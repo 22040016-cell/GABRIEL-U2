@@ -1,0 +1,22 @@
+[
+  {
+    "id_empleado": "1",
+    "nombre": "CARLO ALEXANDER GAONA FLORES",
+    "especialidad": "ING.SISTEMAS"
+  },
+  {
+    "id_empleado": "2",
+    "nombre": "SERGIO ALONSO LOPEZ ALEMAN",
+    "especialidad": "ING.SISTEMAS"
+  },
+  {
+    "id_empleado": "3",
+    "nombre": "JUAN OSORIO",
+    "especialidad": "RECTOR"
+  },
+  {
+    "id_empleado": "4",
+    "nombre": "JUAN CARLOS ZAPATA GONZALES",
+    "especialidad": "INGEBRIO"
+  }
+]
